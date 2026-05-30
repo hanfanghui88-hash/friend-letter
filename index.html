@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>给彤岳的一封信</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main id="story" class="story" aria-live="polite">
+      <section class="slide slide-cover is-active" data-index="0" aria-hidden="false">
+        <img class="slide-bg" src="./assets/photo-01-walk.JPG" alt="两个人在校园路上并肩向前走" />
+        <div class="shade shade-cover" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="kicker">to 彤岳</p>
+          <h1>hi，彤岳</h1>
+          <p>让我以这样的方式记录下我想对你说的话。</p>
+        </div>
+      </section>
+
+      <section class="slide slide-call" data-index="1" aria-hidden="true">
+        <img class="slide-bg" src="./assets/photo-02-graduation.JPG" alt="两个人穿着毕业服坐在一起合影" />
+        <div class="shade shade-call" aria-hidden="true"></div>
+        <figure class="memory-frame cafe-frame">
+          <img src="./assets/photo-04-coffee.JPG" alt="两杯抹茶饮品和两台电脑放在咖啡店桌边" />
+        </figure>
+        <div class="reflection-copy">
+          <p>
+            想说很多，又不知从何说起，其实我很久没有感觉到被稳稳接住情绪了，
+            我都是一个不表露情绪的人，但我很庆幸，那天向你打出电话，而不是我一个人默默消化。
+          </p>
+        </div>
+      </section>
+
+      <section class="slide slide-diary" data-index="2" aria-hidden="true">
+        <div class="shade shade-diary" aria-hidden="true"></div>
+        <div class="diary-shell">
+          <article class="diary-letter-panel">
+            <p>
+              本以为可能只有5.20的一篇日记，但我们后面又有几次深谈。我是一个很少表露内心的人，
+              有时是怕对方接不住，有时是怕麻烦到别人，有时觉得其实没有人真正在意没有意义。
+              但你是一个愿意接住朋友情绪的人，愿意看到对方的人，很庆幸我们有这样的机缘，
+              让我感受到和你做朋友的幸福，我很感动很感动。
+            </p>
+          </article>
+
+          <div class="diary-top">
+            <button class="diary-photo" type="button" data-open-diary aria-label="放大日记照片" title="放大日记照片">
+              <img src="./assets/photo-03-diary.jpg" alt="5月20日的手写日记照片" />
+            </button>
+
+            <article class="diary-copy">
+              <p class="diary-date">5.20</p>
+              <div class="transcript">
+                <p>
+                  我不曾也不敢陷入太过浓烈的感情。<br />
+                  今天，我为你的共情力震撼，<br />
+                  也为你的支持和保护受宠若惊。<br />
+                  很感谢因为这个契机，我又感受到朋友的支持。
+                </p>
+                <p>
+                  我其实习惯了一个人不被理解，自己消化太多情绪。<br />
+                  我是一个很慢、不是很快信任别人的人，<br />
+                  但对于底色善良的女孩儿们，总是很欣赏、很想珍视。
+                </p>
+                <p>
+                  很多时候，我会对我一开始没有识别到的人<br />
+                  戴上壳，很少表达自己，<br />
+                  但其实你和hk都让我感到信任。<br />
+                  我也没有想到，短短一年又能让我遇到<br />
+                  大学四年都再没有过的触动。谢谢你~~
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide slide-final" data-index="3" aria-hidden="true">
+        <img class="slide-bg" src="./assets/photo-05-sunset.JPG" alt="夕阳下两个人并肩走在校园道路上" />
+        <div class="shade shade-final" aria-hidden="true"></div>
+        <figure class="memory-frame polaroid-frame">
+          <img src="./assets/photo-06-polaroid.JPG" alt="一张手持拍立得照片，里面是两个人的夜晚合影" />
+        </figure>
+        <div class="final-copy">
+          <p>相信我们很快会再见面，</p>
+          <p>我们都要好好加油，</p>
+          <p>走过这重要的一程。</p>
+        </div>
+      </section>
+    </main>
+
+    <nav class="controls" aria-label="故事页导航">
+      <button class="round-button" id="prevBtn" type="button" aria-label="上一页" title="上一页">‹</button>
+      <div class="dots" role="tablist" aria-label="页面进度"></div>
+      <button class="round-button" id="nextBtn" type="button" aria-label="下一页" title="下一页">›</button>
+    </nav>
+
+    <button class="restart-button" id="restartBtn" type="button">Replay</button>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <button class="close-button" id="closeLightbox" type="button" aria-label="关闭日记照片" title="关闭">×</button>
+      <img src="./assets/photo-03-diary.jpg" alt="放大的5月20日手写日记照片" />
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
